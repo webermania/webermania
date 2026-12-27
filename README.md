@@ -2,6 +2,8 @@
 
 Careful, security-minded tools, built hands-on and tested in the open. Go, C# and JavaScript.
 
+Most of my work is private; these are the pieces I can open-source.
+
 ## Projects
 
 | Project | What it is | Language |
